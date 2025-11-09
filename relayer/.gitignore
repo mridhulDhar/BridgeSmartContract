@@ -1,0 +1,14 @@
+# Environment variables (NEVER commit these!)
+.env
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+relayer-error.log
+relayer-combined.log
+
+# OS files
+.DS_Store
+Thumbs.db
